@@ -92,7 +92,7 @@ class PopOpenESTest(unittest.TestCase):
         self.assertEqual(default.eval_interval, 3)
         self.assertGreater(default.num_instances, 0)
         self.assertEqual(default.workflow_cls, "pop_openes.PopOpenESWorkflow")
-        self.assertEqual(list(default.recorders), ["log", "aim"])
+        self.assertEqual(list(default.recorders), ["log", "jsonl"])
         self.assertEqual(default.target_workflow.pop_size, 128)
 
     def test_vmap_matches_independent_runs(self):

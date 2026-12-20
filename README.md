@@ -14,7 +14,7 @@ source .venv/bin/activate
 stable Hydra 1.3.2 / OmegaConf 2.3.0, and Aim 3.29.1. EvoRL stays editable at
 `/home/zaber/workspace/evorl`. The experiment's policy workflow and optimizer are
 local (`openes.py`, `openes_optimizer.py`). The inherited default recorders are
-`[log, aim]`; the Pop-OpenES config does not override them.
+`[log, jsonl]`; the Pop-OpenES config does not override them.
 
 ## Algorithm and configuration
 
@@ -179,4 +179,4 @@ Tests use tiny Brax Fast runs to compare vectorized training with independent
 runs, verify member-specific normalization and selection, and check logging,
 forced final evaluation, checkpoint restore, exact episode batches and non-finite
 result handling. GPU smoke validation should also
-exercise Ant through `train.py` with the default Log and Aim recorders.
+exercise Ant through `train.py` with the default Log and JSONL recorders.
